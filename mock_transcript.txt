@@ -1,0 +1,4 @@
+Team: Let's discuss the Q3 roadmap.
+John: I need to finalize the budget report by Friday.
+Jane: We should schedule a follow-up meeting on Monday.
+Team: We will update the project documentation before the end of the week.

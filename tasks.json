@@ -1,0 +1,20 @@
+{
+  "summary": "- Summary bullet 1\n- Summary bullet 2\n- Summary bullet 3",
+  "tasks": [
+    {
+      "action": "finalize the budget report",
+      "deadline": "Friday",
+      "assignee": "Unassigned"
+    },
+    {
+      "action": "schedule a follow-up meeting",
+      "deadline": "Monday",
+      "assignee": "Unassigned"
+    },
+    {
+      "action": "update the project documentation",
+      "deadline": "the end of the week",
+      "assignee": "Unassigned"
+    }
+  ]
+}
